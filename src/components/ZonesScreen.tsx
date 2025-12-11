@@ -178,9 +178,9 @@ export function ZonesScreen({ zones, onSelectArea }: Props) {
             <header className="fixed top-6 left-6 right-6 z-30 flex items-center justify-between p-4 bg-white/70 backdrop-blur-xl border border-white/80 rounded-[2rem] shadow-sm">
                 <div className="flex flex-col">
 
-                    <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">{thaiDate.full}</span>
+                    <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">ยินดีต้อนรับทีมงาน</span>
                     <h1 className="text-lg font-bold text-slate-900 leading-tight">
-                        ยินดีต้อนรับทีมงาน<br />
+                        <span style={{ color: '#000000ff' }}>IMPACT CLEANING SERVICES</span><br />
                         <span style={{ color: '#00c1b8' }}>Lotus</span>
                         <span style={{ color: '#fbc300' }}>'s</span>
                         <span > สระบุรี</span>
